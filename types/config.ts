@@ -16,7 +16,7 @@
  * 
  * @interface MConnectConfig
  * @property {string} apiKey - API key for authentication (required)
- * @property {string} [baseUrl] - Base URL for the API (optional, defaults to https://api.mstock.trade)
+ * @property {string} [baseUrl] - Base URL for the API (optional, defaults to https://api.miraeassetmaps.in)
  * @property {number} [timeout] - Request timeout in milliseconds (optional, defaults to 30000)
  * @property {Object} [retry] - Retry configuration for failed requests (optional)
  * @property {number} [retry.maxRetries=3] - Maximum number of retry attempts
@@ -26,7 +26,7 @@
  * ```typescript
  * const config: MConnectConfig = {
  *   apiKey: 'your-api-key',
- *   baseUrl: 'https://api.mstock.trade',
+ *   baseUrl: 'https://api.miraeassetmaps.in',
  *   timeout: 30000,
  *   retry: {
  *     maxRetries: 3,
@@ -60,7 +60,7 @@ export interface MConnectConfig {
  * @interface MTickerConfig
  * @property {string} api_key - API key for authentication (required)
  * @property {string} access_token - Access token for WebSocket authentication (required)
- * @property {string} [baseSocketUrl] - Base WebSocket URL (optional, defaults to wss://ws.mstock.trade)
+ * @property {string} [baseSocketUrl] - Base WebSocket URL (optional, defaults to wss://ws.miraeassetmaps.in)
  * @property {number} [maxReconnectionAttempts=5] - Maximum reconnection attempts on connection failure
  * @property {number} [reconnectDelay=5000] - Delay between reconnection attempts in milliseconds
  * @property {number} [connectionTimeout=30000] - Connection timeout in milliseconds
@@ -71,7 +71,7 @@ export interface MConnectConfig {
  * const tickerConfig: MTickerConfig = {
  *   api_key: 'your-api-key',
  *   access_token: 'your-access-token',
- *   baseSocketUrl: 'wss://ws.mstock.trade',
+ *   baseSocketUrl: 'wss://ws.miraeassetmaps.in',
  *   maxReconnectionAttempts: 5,
  *   reconnectDelay: 5000,
  *   autoReconnect: true
@@ -112,7 +112,7 @@ export interface MTickerConfig {
  * @example
  * ```typescript
  * const httpConfig: HttpClientConfig = {
- *   baseURL: 'https://api.mstock.trade',
+ *   baseURL: 'https://api.miraeassetmaps.in',
  *   timeout: 30000,
  *   headers: {
  *     'Content-Type': 'application/json',

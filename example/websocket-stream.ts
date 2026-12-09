@@ -40,7 +40,7 @@ async function main() {
     const userMode = MTicker.MODE_SNAP; // User can change this to MODE_LTP, MODE_QUOTE, or MODE_SNAP
     
     // Initialize MTicker with user-defined default mode
-    const mTicker = new MTicker(apiKey, accessToken, 'wss://ws.mstock.trade', true, true, 50, 60000, userMode);
+    const mTicker = new MTicker(apiKey, accessToken, 'wss://ws.miraeassetmaps.in', true, true, 50, 60000, userMode);
     
     // Event handlers
     mTicker.on('ticks', (ticks) => {

@@ -156,9 +156,9 @@ export const INTERVALS = {
  * @property {number} TIMEOUT - Request timeout duration (milliseconds)
  */
 export const DEFAULTS = {
-    API_BASE_URL: 'https://api.mstock.trade',
-    SOCKET_BASE_URL: 'wss://ws.mstock.trade',
-    wsURL: 'wss://ws.mstock.trade',
+    API_BASE_URL: 'https://api.miraeassetmaps.in',
+    SOCKET_BASE_URL: 'wss://ws.miraeassetmaps.in',
+    wsURL: 'wss://ws.miraeassetmaps.in',
     MAX_RECONNECTION_ATTEMPTS: 5,
     RECONNECT_DELAY: 5000,
     TIMEOUT: 30000,
