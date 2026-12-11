@@ -40,7 +40,7 @@ import {
  * @class MConnect
  * @example
  * ```typescript
- * const client = new MConnect('https://api.mstock.trade', 'your-api-key');
+ * const client = new MConnect('https://api.miraeassetmaps.in', 'your-api-key');
  * await client.login({ clientcode: 'user', password: 'pass', totp: '123456', state: 'state' });
  * ```
  */
@@ -53,7 +53,7 @@ export class MConnect {
     /**
      * Creates an instance of MConnect
      * 
-     * @param {string} baseUrl - Base URL for the API (defaults to https://api.mstock.trade)
+     * @param {string} baseUrl - Base URL for the API (defaults to https://api.miraeassetmaps.in)
      * @param {string} apiKey - API key for authentication
      * @param {string | null} [jwtToken=null] - JWT token for authenticated requests
      */

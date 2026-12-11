@@ -4,7 +4,7 @@
  * Package name: mconnectb
  */
 
-//import { MConnect} from '@mstock-mirae-asset/nodetradingapi-typeb'
+//import { MConnect} from '@maps-mirae-asset/nodetradingapi-typeb'
 import { MConnect } from  '../lib/connect';
 import { MConnectConfig } from '../types/config';
 import { 
@@ -29,13 +29,13 @@ import {
 // Initialize the SDK with your configuration
 const config: MConnectConfig = {
     apiKey: 'ENTER_YOUR_API_KEY_HERE',
-    baseUrl: 'https://api.mstock.trade',
+    baseUrl: 'https://api.miraeassetmaps.in',
     timeout: 30000,
 };
 
 // Create an instance of MConnect
 const client = new MConnect(
-    config.baseUrl || 'https://api.mstock.trade',
+    config.baseUrl || 'https://api.miraeassetmaps.in',
     config.apiKey,
     null // jwtToken - will be set after login
 );

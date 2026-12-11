@@ -1,17 +1,17 @@
 # TradingAPI TypeB TypeScript/JavaScript SDK
 
-[![npm version](https://badge.fury.io/js/@mstock-mirae-asset%2Fnodetradingapi-typeb.svg)](https://www.npmjs.com/package/@mstock-mirae-asset/nodetradingapi-typeb)
+[![npm version](https://badge.fury.io/js/@maps-mirae-asset%2Fnodetradingapi-typeb.svg)](https://www.npmjs.com/package/@maps-mirae-asset/nodetradingapi-typeb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
 
 
 The official TypeScript/JavaScript client for communicating with the TypeB Trading API.
 
-mStock TypeB is a comprehensive trading API that provides capabilities required to build a complete investment and trading platform. Execute orders in real time, manage user portfolio, stream live market data (WebSockets), and more.
+MAPS TypeB is a comprehensive trading API that provides capabilities required to build a complete investment and trading platform. Execute orders in real time, manage user portfolio, stream live market data (WebSockets), and more.
 
 ## Documentation
 
-- [TradingAPI documentation](https://tradingapi.mstock.com/)
+- [TradingAPI documentation](https://tradingapi.maps.com/)
 - [Examples](./examples/)
 - [Testing Guide](./test/RUNTEST.md)
 
@@ -23,10 +23,10 @@ mStock TypeB is a comprehensive trading API that provides capabilities required 
 
 npm install
 
-Install via [npm](https://www.npmjs.com/package/@mstock-mirae-asset/nodetradingapi-typeb)
+Install via [npm](https://www.npmjs.com/package/@maps-mirae-asset/nodetradingapi-typeb)
 
 ```bash
-npm install @mstock-mirae-asset/nodetradingapi-typeb
+npm install @maps-mirae-asset/nodetradingapi-typeb
 ```
 ##  Features
 
@@ -46,10 +46,10 @@ npm install @mstock-mirae-asset/nodetradingapi-typeb
 ### Basic Setup
 
 ```typescript
-import { MConnect } from '@mstock-mirae-asset/nodetradingapi-typeb';
+import { MConnect } from '@maps-mirae-asset/nodetradingapi-typeb';
 
 // Initialize the client
-const client = new MConnect('https://api.mstock.trade', 'your-api-key');
+const client = new MConnect('https://api.miraeassetmaps.in', 'your-api-key');
 
 // Login
 const loginResponse = await client.login({
@@ -187,10 +187,10 @@ const calculation = await client.calculateBasket({
 ### WebSocket Market Data
 
 ```typescript
-import { MTicker } from '@mstock-mirae-asset/nodetradingapi-typeb';
+import { MTicker } from '@maps-mirae-asset/nodetradingapi-typeb';
 
 // Initialize MTicker
-const ticker = new MTicker(apiKey, accessToken, 'wss://ws.mstock.trade', true);
+const ticker = new MTicker(apiKey, accessToken, 'wss://ws.miraeassetmaps.in', true);
 
 // Event handlers
 ticker.on('ticks', (ticks) => {
@@ -335,7 +335,7 @@ npm run build
 
 MIT License - see [LICENSE](LICENSE) file for details.
 
-mStock By Mirae Asset Capital Markets (India) Pvt. Ltd. (c) 2025. Licensed under the MIT License.
+MAPS By Mirae Asset Capital Markets (India) Pvt. Ltd. (c) 2025. Licensed under the MIT License.
 
 
 ## Support

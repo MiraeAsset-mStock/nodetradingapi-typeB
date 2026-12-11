@@ -118,8 +118,8 @@ export const ROUTES = {
  * @property {boolean} debug - Debug mode flag for verbose logging
  */
 export const DEFAULTS = {
-    baseURL: 'https://api.mstock.trade',
-    wsURL: 'wss://ws.mstock.trade',
+    baseURL: 'https://api.miraeassetmaps.in',
+    wsURL: 'wss://ws.miraeassetmaps.in',
     timeout: 7000,
     debug: false
 };

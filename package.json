@@ -1,5 +1,5 @@
 {
-  "name": "@mstock/mconnectb",
+  "name": "@maps-mirae-asset/nodetradingapi-typeb",
   "version": "1.0.0",
   "description": "The official TypeScript/JavaScript client for mConnect TypeB Trading API",
   "main": "dist/lib/index.js",
@@ -29,27 +29,24 @@
     "javascript",
     "websocket",
     "market-data",
-    "mstock",
+    "maps",
     "stock-market",
     "financial-api",
     "real-time-data"
   ],
   "author": {
-    "name": "mStock by Mirae Asset"
+    "name": "maps by Mirae Asset"
   },
   "license": "MIT",
-  "homepage": "https://github.com/MiraeAsset-mStock/nodetradingapi-typeB#readme",
+  "homepage": "https://github.com/MiraeAsset-maps/nodetradingapi-typeB#readme",
   "bugs": {
-    "url": "https://github.com/MiraeAsset-mStock/nodetradingapi-typeB/issues"
+    "url": "https://github.com/MiraeAsset-maps/nodetradingapi-typeB/issues"
   },
   "engines": {
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "@mstock-mirae-asset/nodetradingapi-typeb": "^0.0.2",
     "axios": "^1.6.0",
-    "node": "^24.8.0",
-    "tsc": "^2.0.4",
     "ws": "^8.14.0"
   },
   "devDependencies": {
@@ -75,7 +72,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/MiraeAsset-mStock/nodetradingapi-typeB.git"
+    "url": "git+https://github.com/MiraeAsset-maps/nodetradingapi-typeB.git"
   },
   "publishConfig": {
     "access": "public",
